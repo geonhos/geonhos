@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 견고한 아키텍처 위에 AI 기술을 더해<br>비즈니스 문제를 해결하는 8년 차 백엔드 개발자입니다.
+# 🚀 견고한 아키텍처 위에 AI 기술을 더해<br>비즈니스 문제를 해결하는 개발자입니다.
 
 </div>
 
@@ -16,7 +16,7 @@
 
 <br>
 
-### 💼 Career Highlights
+### 💼 Career Highlights (2018.12 - ing)
 
 - **AI Engineering:** LangChain & RAG 기반 VOC 자동화 에이전트 개발
 - **Global Payment:** 글로벌 결제 시스템 아키텍처 설계 및 트래픽 처리 
